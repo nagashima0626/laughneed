@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "ホームページリニューアル",
+    "date": "2026-12-27",
+    "category": "NEWS",
+    "body": "",
+    "link": "",
+    "linkLabel": "",
+    "sortOrder": 1
+  },
+  {
+    "title": "ラフニのクリスマスソングが発表",
+    "date": "2026-12-24",
+    "category": "MUSIC",
+    "body": "",
+    "link": "https://www.youtube.com/watch?v=2cSZ74qCUrI",
+    "linkLabel": "",
+    "sortOrder": 1
+  }
+]
