@@ -32,6 +32,40 @@
 	"youtube": "https://youtu.be/JzW22tjywdc",
 	"booth": "",
 	"sortOrder": 2
+  },
+  {
+	"slug": "2nd-ep",
+	"title": "Trip,Trip,Trip",
+	"releaseDate": "2025-10-26",
+	"event": "M3秋2025",
+	"jacket": "/images/releases/TripTripTrip_artwork.png",
+	"description": "「旅」をテーマに7つの楽曲を収録",
+	"tracks": [
+	  { "number": 1, "title": "トラック名", "youtube": "" }
+	],
+	"credits": [
+	  { "role": "Compose", "name": "担当者名" }
+	],
+	"youtube": "https://youtu.be/FRe7YYWG7Bc",
+	"booth": "",
+	"sortOrder": 3
+  },
+  {
+	"slug": "1st-ep",
+	"title": "Rain,Rain,Rain",
+	"releaseDate": "2025-04-27",
+	"event": "M3春2025",
+	"jacket": "/images/releases/rain,rain,rain_artwork.png",
+	"description": "「雨」をテーマに7つの楽曲を収録",
+	"tracks": [
+	  { "number": 1, "title": "トラック名", "youtube": "" }
+	],
+	"credits": [
+	  { "role": "Compose", "name": "担当者名" }
+	],
+	"youtube": "https://youtu.be/AfQKyIHYBYk",
+	"booth": "",
+	"sortOrder": 3
   }
 	
 ]
