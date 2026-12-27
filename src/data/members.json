@@ -8,5 +8,15 @@
       { "label": "X", "url": "https://x.com/ShikakuiSquare" }
     ],
     "sortOrder": 1
+  },
+  {
+    "name": "李SY",
+    "image": "/images/members/risai.jpg",
+    "role": "composer",
+    "bio": "Kawaiiひと",
+    "links": [
+      { "label": "X", "url": "https://x.com/say_syuu" }
+    ],
+    "sortOrder": 2
   }
 ]
