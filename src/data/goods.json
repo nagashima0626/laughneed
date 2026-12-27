@@ -1,5 +1,15 @@
 {
-  "shopUrl": "",
+  "shopUrl": "https://laughneed2024.booth.pm/items/9081195",
   "shopLabel": "BOOTH",
-  "items": []
+  "items": [
+      {
+      "name": "百鬼夜行",
+      "description": "商品説明",
+      "price": "¥1,000",
+      "image": "",
+      "url": "",
+      "linkLabel": "BOOTHで見る",
+      "sortOrder": 1
+    }
+  ]
 }
