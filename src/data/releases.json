@@ -1,1 +1,21 @@
-[]
+[
+	[
+	  {
+	    "slug": "example-ep",
+	    "title": "Palette",
+	    "releaseDate": "2026-10-25",
+	    "event": "M3秋2026",
+	    "jacket": "/images/releases/Palette_artwork.png",
+	    "description": "「色彩」をテーマに9つの楽曲を収録",
+	    "tracks": [
+	      { "number": 1, "title": "トラック名", "youtube": "" }
+	    ],
+	    "credits": [
+	      { "role": "Compose", "name": "担当者名" }
+	    ],
+	    "youtube": "",
+	    "booth": "",
+	    "sortOrder": 1
+	  }
+	]
+]
