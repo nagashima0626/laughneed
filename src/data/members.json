@@ -5,7 +5,8 @@
     "role": "composer",
     "bio": "現代風バンドサウンド",
     "links": [
-      { "label": "X", "url": "https://x.com/ShikakuiSquare" }
+      { "label": "X", "url": "https://x.com/ShikakuiSquare" },
+      { "label": "YOUTUBE", "url": "https://www.youtube.com/channel/UC771sQIlB2cXeHvaCnOBFfw" }
     ],
     "sortOrder": 1
   },
@@ -15,7 +16,8 @@
     "role": "composer",
     "bio": "Kawaiiひと",
     "links": [
-      { "label": "X", "url": "https://x.com/say_syuu" }
+      { "label": "X", "url": "https://x.com/say_syuu" },
+      { "label": "YOUTUBE", "url": "https://www.youtube.com/@risai_m" }
     ],
     "sortOrder": 2
   }
