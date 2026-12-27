@@ -1,19 +1,37 @@
-	[
-	  {
-	    "slug": "example-ep",
-	    "title": "Palette",
-	    "releaseDate": "2026-10-25",
-	    "event": "M3秋2026",
-	    "jacket": "/images/releases/Palette_artwork.png",
-	    "description": "「色彩」をテーマに9つの楽曲を収録",
-	    "tracks": [
-	      { "number": 1, "title": "トラック名", "youtube": "" }
-	    ],
-	    "credits": [
-	      { "role": "Compose", "name": "担当者名" }
-	    ],
-	    "youtube": "",
-	    "booth": "",
-	    "sortOrder": 1
-	  }
-	]
+[
+  {
+	"slug": "4thep",
+	"title": "Palette",
+	"releaseDate": "2026-10-25",
+	"event": "M3秋2026",
+	"jacket": "/images/releases/Palette_artwork.png",
+	"description": "「色彩」をテーマに9つの楽曲を収録",
+	"tracks": [
+	  { "number": 1, "title": "トラック名", "youtube": "" }
+	],
+	"credits": [
+	  { "role": "Compose", "name": "担当者名" }
+	],
+	"youtube": "https://youtu.be/tmuZw9kC6sk",
+	"booth": "",
+	"sortOrder": 1
+  },
+  {
+	"slug": "3rd-ep",
+	"title": "Promises",
+	"releaseDate": "2026-04-26",
+	"event": "M3春2026",
+	"jacket": "/images/releases/Promises_artwork.jpg",
+	"description": "「約束」をテーマに9つの楽曲を収録",
+	"tracks": [
+	  { "number": 1, "title": "トラック名", "youtube": "" }
+	],
+	"credits": [
+	  { "role": "Compose", "name": "担当者名" }
+	],
+	"youtube": "https://youtu.be/JzW22tjywdc",
+	"booth": "",
+	"sortOrder": 2
+  }
+	
+]
