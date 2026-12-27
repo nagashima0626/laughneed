@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "シカクイスクエア",
+    "image": "/images/members/sq.jpg",
+    "role": "composer",
+    "bio": "現代風バンドサウンド",
+    "links": [
+      { "label": "X", "url": "https://x.com/ShikakuiSquare" }
+    ],
+    "sortOrder": 1
+  }
+]
