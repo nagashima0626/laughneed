@@ -20,7 +20,7 @@
   "xUrl": "https://x.com/LaughNeed2024",
   "xLabel": "公式X (@LaughNeed2024)",
   "contact": {
-    "email": "",
+    "email": "laughneed2024@gmail.com",
     "intro": "ラフニへのお問い合わせ・制作のご相談・イベントに関するご連絡は、現在公式Xより受け付けております。",
     "note": "返信までにお時間をいただく場合がございます。あらかじめご了承ください。",
     "otherContacts": []
@@ -29,7 +29,11 @@
     {
       "label": "X",
       "url": "https://x.com/LaughNeed2024"
-    }
+    },
+    {
+      "label": "YOUTUBE",
+      "url": "https://www.youtube.com/@%E3%83%A9%E3%83%95%E3%83%8B"
+    }    
   ],
   "copyrightOwner": "ラフニ"
 }
